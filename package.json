@@ -36,7 +36,7 @@
         "winston": "^3.19.0"
     },
     "devDependencies": {
-        "@comunica/query-sparql": "^5.5.0",
+        "@comunica/query-sparql": "^5.5.1",
         "@rdfc/js-runner": "^3.4.2",
         "@rdfjs/types": "^2.0.1",
         "@types/n3": "^1.26.6",
@@ -45,13 +45,13 @@
         "@typescript-eslint/parser": "^8.74.0",
         "@vitest/coverage-v8": "^5.1.2",
         "eslint": "^9.39.3",
-        "eslint-config-prettier": "^10.1.8",
+        "eslint-config-prettier": "^10.1.9",
         "fastify": "^5.12.8",
         "husky": "^9.1.7",
         "ts-patch": "^3.3.0",
-        "tsc-alias": "^1.9.11",
+        "tsc-alias": "^1.9.12",
         "typescript": "^5.9.3",
-        "vite": "^8.3.8",
+        "vite": "^8.4.0",
         "vite-tsconfig-paths": "^6.1.1",
         "vitest": "^5.1.2"
     }
