@@ -31,7 +31,7 @@
         "@treecg/types": "^0.4.6",
         "n3": "^2.13.12",
         "rdf-data-factory": "^2.1.0",
-        "rdf-stores": "^2.10.3",
+        "rdf-stores": "^2.11.0",
         "undici": "^7.30.5",
         "winston": "^3.19.0"
     },
@@ -45,13 +45,13 @@
         "@typescript-eslint/parser": "^8.75.0",
         "@vitest/coverage-v8": "^5.1.2",
         "eslint": "^9.39.3",
-        "eslint-config-prettier": "^10.1.9",
+        "eslint-config-prettier": "^10.2.0",
         "fastify": "^5.12.8",
         "husky": "^9.1.7",
         "ts-patch": "^3.3.0",
         "tsc-alias": "^1.9.12",
         "typescript": "^5.9.3",
-        "vite": "^8.4.1",
+        "vite": "^8.4.2",
         "vite-tsconfig-paths": "^6.1.1",
         "vitest": "^5.1.2"
     }
