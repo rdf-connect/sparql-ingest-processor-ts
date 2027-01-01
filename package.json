@@ -31,7 +31,7 @@
         "@treecg/types": "^0.4.6",
         "n3": "^2.13.12",
         "rdf-data-factory": "^2.1.0",
-        "rdf-stores": "^2.11.0",
+        "rdf-stores": "^2.11.1",
         "undici": "^7.30.5",
         "winston": "^3.19.0"
     },
